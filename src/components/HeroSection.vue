@@ -9,7 +9,7 @@ const descargaUrl =
   <section id="inicio" class="relative overflow-hidden">
     <!-- Cuadrícula tipo hoja de conteo, difuminada en los bordes -->
     <div
-      class="bg-grid-paper pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_85%_75%_at_50%_35%,black_35%,transparent_100%)]"
+      class="bg-grid-paper pointer-events-none absolute inset-0 mask-[radial-gradient(ellipse_85%_75%_at_50%_35%,black_35%,transparent_100%)]"
       aria-hidden="true"
     ></div>
     <!-- Halo azul suave arriba a la derecha -->
