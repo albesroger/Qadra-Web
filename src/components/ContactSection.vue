@@ -1,4 +1,4 @@
-<script>
+<script setup>
 const telefonoVisible = "+53 55506056";
 const whatsappUrl = `https://wa.me/5355506056?text=${encodeURIComponent(
   "Hola, quiero información sobre Qadra.",
