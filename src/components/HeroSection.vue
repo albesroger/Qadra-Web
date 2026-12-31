@@ -57,7 +57,7 @@ const descargaUrl =
             </svg>
           </a>
           <a
-            href="#caracteristicas"
+            href="#como-funciona"
             class="inline-flex items-center justify-center gap-2.5 rounded-2xl border-2 border-ink/15 bg-white/70 px-6 py-4 text-base font-bold text-ink transition hover:border-ink/30 hover:bg-white"
           >
             Ver cómo funciona

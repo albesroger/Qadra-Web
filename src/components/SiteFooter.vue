@@ -17,7 +17,7 @@ const links = [
 </script>
 
 <template>
-  <footer id="contacto" class="scroll-mt-18">
+  <footer class="scroll-mt-18">
     <!-- Pie de página -->
     <div class="relative overflow-hidden bg-pine-deep text-paper">
       <div

@@ -32,12 +32,16 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <header class="sticky top-0 z-50 border-b border-ink/10 bg-paper/85 backdrop-blur-md">
-    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:h-18 lg:px-8">
+  <header
+    class="sticky top-0 z-50 border-b border-ink/10 bg-paper/85 backdrop-blur-md"
+  >
+    <div
+      class="mx-auto flex h-14 max-w-6xl items-center justify-between px-5 sm:h-16 lg:px-8"
+    >
       <!-- Marca: wordmark blanco sobre chip pino -->
       <a
         href="#inicio"
-        class="flex items-center rounded-xl bg-pine px-3 py-2.5 text-[19px] shadow-sm transition hover:bg-pine-deep sm:text-[21px]"
+        class="flex items-center"
         aria-label="Qadra — inicio"
         @click="close"
       >
@@ -64,7 +68,12 @@ onBeforeUnmount(() => {
           class="hidden items-center gap-2 rounded-xl bg-sky px-4 py-2.5 text-sm font-extrabold text-ink shadow-sm transition hover:bg-sky/85 sm:inline-flex"
         >
           Descargar
-          <svg class="h-4 w-4" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <svg
+            class="h-4 w-4"
+            viewBox="0 0 20 20"
+            fill="none"
+            aria-hidden="true"
+          >
             <path
               d="M10 3.5v9m0 0 3.4-3.4M10 12.5 6.6 9.1M4 15.5h12"
               stroke="currentColor"
@@ -84,7 +93,13 @@ onBeforeUnmount(() => {
           :aria-label="open ? 'Cerrar menú' : 'Abrir menú'"
           @click="toggle"
         >
-          <svg v-if="!open" class="h-5 w-5" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <svg
+            v-if="!open"
+            class="h-5 w-5"
+            viewBox="0 0 20 20"
+            fill="none"
+            aria-hidden="true"
+          >
             <path
               d="M3 5.5h14M3 10h14M3 14.5h14"
               stroke="currentColor"
@@ -92,7 +107,13 @@ onBeforeUnmount(() => {
               stroke-linecap="round"
             />
           </svg>
-          <svg v-else class="h-5 w-5" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <svg
+            v-else
+            class="h-5 w-5"
+            viewBox="0 0 20 20"
+            fill="none"
+            aria-hidden="true"
+          >
             <path
               d="M5 5l10 10M15 5 5 15"
               stroke="currentColor"
@@ -137,7 +158,12 @@ onBeforeUnmount(() => {
           @click="close"
         >
           Descargar QADRA
-          <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <svg
+            class="h-5 w-5"
+            viewBox="0 0 20 20"
+            fill="none"
+            aria-hidden="true"
+          >
             <path
               d="M10 3.5v9m0 0 3.4-3.4M10 12.5 6.6 9.1M4 15.5h12"
               stroke="currentColor"
@@ -147,7 +173,9 @@ onBeforeUnmount(() => {
             />
           </svg>
         </a>
-        <p class="mt-3 text-center font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft">
+        <p
+          class="mt-3 text-center font-mono text-[11px] uppercase tracking-[0.14em] text-ink-soft"
+        >
           Windows y macOS · Funciona sin internet
         </p>
       </div>
