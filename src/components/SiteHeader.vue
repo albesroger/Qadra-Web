@@ -8,6 +8,7 @@ const links = [
   { label: "Características", href: "#caracteristicas" },
   { label: "Cómo funciona", href: "#como-funciona" },
   { label: "Precios", href: "#precios" },
+  { label: "Contacto", href: "#contacto" },
 ];
 
 const descargaUrl =

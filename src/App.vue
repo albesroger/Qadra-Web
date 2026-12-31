@@ -5,6 +5,8 @@ import MovementTicker from "./components/MovementTicker.vue";
 import FeatureSection from "./components/FeatureSection.vue";
 import HowItWorksSection from "./components/HowItWorksSection.vue";
 import PricingSection from "./components/PricingSection.vue";
+import SiteFooter from "./components/SiteFooter.vue";
+import ContactSection from "./components/ContactSection.vue";
 </script>
 
 <template>
@@ -15,5 +17,7 @@ import PricingSection from "./components/PricingSection.vue";
     <FeatureSection />
     <HowItWorksSection />
     <PricingSection />
+    <ContactSection />
+    <SiteFooter />
   </main>
 </template>
