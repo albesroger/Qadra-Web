@@ -45,7 +45,7 @@ const planes = [
 </script>
 
 <template>
-  <section id="precios" class="relative scroll-mt-20 bg-paper py-16 sm:py-20 lg:py-28">
+  <section id="precios" class="relative scroll-mt-18 bg-paper py-8 sm:py-6 lg:py-8">
     <div class="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
       <!-- Encabezado -->
       <div class="max-w-2xl" v-reveal>
@@ -54,7 +54,7 @@ const planes = [
           <span class="tag-label text-ink-soft">Precios</span>
         </p>
         <h2
-          class="mt-5 text-balance text-[2rem] font-extrabold leading-[1.02] tracking-[-0.04em] text-ink sm:text-5xl"
+          class="mt-3 text-balance text-[2rem] font-extrabold leading-[1.02] tracking-[-0.04em] text-ink sm:text-5xl"
         >
           Un precio claro,
           <span class="marker-sky">sin sorpresas</span>.
@@ -67,7 +67,7 @@ const planes = [
       <!-- Prueba gratis -->
       <div
         v-reveal
-        class="relative mt-10 overflow-hidden rounded-[28px] bg-pine-deep p-6 text-paper sm:mt-12 sm:p-8 lg:p-10"
+        class="relative mt-5 overflow-hidden rounded-[28px] bg-pine-deep p-6 text-paper sm:mt-8 sm:p-8 lg:p-10"
       >
         <div class="bg-grid-dark pointer-events-none absolute inset-0 opacity-60" aria-hidden="true"></div>
         <div
@@ -91,8 +91,8 @@ const planes = [
 
           <div class="flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:justify-between lg:flex-col lg:items-end xl:flex-row">
             <p class="flex items-baseline gap-2.5">
-              <span class="text-7xl font-extrabold leading-none tracking-[-0.05em] text-sky sm:text-8xl">14</span>
-              <span class="tag-label leading-[1.5] text-paper/60">días<br />gratis</span>
+              <span class="text-7xl font-extrabold leading-none tracking-tighter text-sky sm:text-8xl">14</span>
+              <span class="tag-label leading-normal text-paper/60">días<br />gratis</span>
             </p>
             <a
               :href="descargaUrl"

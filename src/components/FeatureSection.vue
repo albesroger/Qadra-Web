@@ -4,7 +4,7 @@ const tagBase = "tag-label flex items-center gap-2";
 </script>
 
 <template>
-  <section id="caracteristicas" class="relative scroll-mt-20 bg-paper py-16 sm:py-20 lg:py-28">
+  <section id="caracteristicas" class="relative scroll-mt-18 bg-paper py-16 sm:py-20 lg:py-8">
     <div class="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
       <!-- Encabezado de sección -->
       <div class="max-w-2xl" v-reveal>
@@ -24,7 +24,7 @@ const tagBase = "tag-label flex items-center gap-2";
       </div>
 
       <!-- Bento de características -->
-      <div class="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 lg:grid-cols-12 lg:gap-5">
+      <div class="mt-2 grid grid-cols-1 gap-4 sm:mt-4 sm:grid-cols-2 lg:grid-cols-12 lg:gap-5">
         <!-- A · Ventas y caja -->
         <article
           v-reveal

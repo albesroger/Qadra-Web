@@ -33,7 +33,7 @@ const pasos = [
 <template>
   <section
     id="como-funciona"
-    class="relative scroll-mt-20 overflow-hidden bg-pine-deep py-16 text-paper sm:py-20 lg:py-28"
+    class="relative scroll-mt-18 overflow-hidden bg-pine-deep py-16 text-paper sm:py-20 lg:py-8"
   >
     <!-- Fondo -->
     <div class="bg-grid-dark pointer-events-none absolute inset-0 opacity-60" aria-hidden="true"></div>
@@ -54,7 +54,7 @@ const pasos = [
           <span class="tag-label text-paper/70">Cómo funciona</span>
         </p>
         <h2
-          class="mt-5 text-balance text-[2rem] font-extrabold leading-[1.02] tracking-[-0.04em] sm:text-5xl"
+          class="mt-3 text-balance text-[2rem] font-extrabold leading-[1.02] tracking-[-0.04em] sm:text-5xl"
         >
           De cero a tu inventario bajo control, en
           <span class="text-sky">tres pasos</span>.
@@ -65,7 +65,7 @@ const pasos = [
       </div>
 
       <!-- Pasos -->
-      <ol class="relative mt-12 grid gap-10 sm:mt-14 lg:grid-cols-3 lg:gap-8">
+      <ol class="relative mt-12 grid gap-10 sm:mt-5 lg:grid-cols-3 lg:gap-8">
         <li
           v-for="(paso, i) in pasos"
           :key="paso.numero"
@@ -79,7 +79,7 @@ const pasos = [
               aria-hidden="true"
             ></div>
             <div
-              class="pointer-events-none absolute left-16 right-[-2rem] top-7 hidden border-t-2 border-dashed border-white/20 lg:block"
+              class="pointer-events-none absolute left-16 right-8 top-7 hidden border-t-2 border-dashed border-white/20 lg:block"
               aria-hidden="true"
             ></div>
           </template>
@@ -106,7 +106,7 @@ const pasos = [
               <li
                 v-for="detalle in paso.detalles"
                 :key="detalle"
-                class="rounded-full border border-white/15 bg-white/[0.06] px-3 py-1.5 text-xs font-bold text-paper/85"
+                class="rounded-full border border-white/15 bg-white/6 px-3 py-1.5 text-xs font-bold text-paper/85"
               >
                 {{ detalle }}
               </li>
@@ -116,7 +116,7 @@ const pasos = [
       </ol>
 
       <!-- CTA final -->
-      <div class="mt-12 flex flex-col items-start gap-4 sm:mt-16 sm:flex-row sm:items-center sm:justify-between" v-reveal>
+      <div class="mt-5 flex flex-col items-start gap-4 sm:mt-10 sm:flex-row sm:items-center sm:justify-between" v-reveal>
         <p class="max-w-md text-balance text-lg font-bold leading-snug tracking-[-0.01em] sm:text-xl">
           ¿Listo para tener tu inventario cuadrado?
         </p>
